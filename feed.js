@@ -1,8 +1,8 @@
-/* Lumen feed: lapisan server-side berita dan kalender dengan fallback bertingkat dan cache.
+/* Athanora feed: lapisan server-side berita dan kalender dengan fallback bertingkat dan cache.
    /api/feed?k=news  -> berita 24 jam (GDELT, CNBC, Reuters via Google News, Investing, BBC, Al Jazeera, FXStreet, Yahoo, CoinDesk)
    /api/feed?k=cal   -> kalender ekonomi (Fair Economy dengan dua host, cache, lalu data terakhir yang masih berlaku) */
-const UA = 'Mozilla/5.0 (compatible; LumenFeed/1.0)';
-const MEM = (globalThis.__lumenFeed = globalThis.__lumenFeed || { news: null, cal: null });
+const UA = 'Mozilla/5.0 (compatible; AthanoraFeed/1.0)';
+const MEM = (globalThis.__athanoraFeed = globalThis.__athanoraFeed || { news: null, cal: null });
 const TIER1 = [
   ['cnbc-top', 'https://www.cnbc.com/id/100003114/device/rss/rss.html'], ['cnbc-finance', 'https://www.cnbc.com/id/10000664/device/rss/rss.html'],
   ['cnbc-economy', 'https://www.cnbc.com/id/20910258/device/rss/rss.html'], ['cnbc-world', 'https://www.cnbc.com/id/100727362/device/rss/rss.html'],
