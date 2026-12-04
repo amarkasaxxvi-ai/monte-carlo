@@ -1,0 +1,17 @@
+/* ===== Perapihan: permukaan rata, tanpa blur dan glow, aksen lime secukupnya ===== */
+.stage { display: none; } html, body { background: #0B0B0C; } * { text-shadow: none; }
+.glass, .panel { background: #141416; border: 1px solid rgba(255, 255, 255, .09); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; } .glass::before, .glass::after { display: none; }
+.bnav, .mini, .cv-btn, .cv-pill, .cv-tools, .cv__brief, .cmp-chip, .cv__fav, .cv__hint, .cv__sel, .symbol__btn, .cv__top .symbol__btn { -webkit-backdrop-filter: none; backdrop-filter: none; background: #18181b; box-shadow: none; }
+.bnav { box-shadow: 0 -1px 0 rgba(255, 255, 255, .06); } .sheet-bg { background: rgba(0, 0, 0, .6); }
+.brand > :first-child { background: #C6F432 !important; box-shadow: none !important; filter: none !important; border-radius: 50%; } .topbar .brand__name { letter-spacing: .01em; }
+.globe-wrap { background: radial-gradient(circle at 50% 42%, #27406f 0%, #172a4d 62%, #101e3a 100%); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+.pa-conf { margin: 0; font-size: 12px; color: var(--ink-3); } .pa-conf[data-c="Tinggi"] { color: #C6F432; font-weight: 600; } .pa-conf[data-c="Rendah"] { color: #FFB547; }
+/* Kontrol horizon */
+.hz { display: grid; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .04); } .hz__top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-weight: 600; } .hz__val { font-size: 15px; } .hz__val b { font: 700 22px var(--font-d); color: #C6F432; } .hz__val small { color: var(--ink-3); font-weight: 400; font-size: 12px; }
+.hz__row { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 12px; } .hz__b { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: #1e1e22; color: #fff; font-size: 22px; line-height: 1; cursor: pointer; } .hz__b:active { background: #2a2a30; }
+#cfg-horizon { width: 100%; height: 32px; accent-color: #C6F432; touch-action: pan-y; } .hz__presets { gap: 8px; flex-wrap: wrap; } .hz__presets button { min-width: 52px; padding: 8px 14px; font-size: 13px; }
+
+.news { grid-template-columns: minmax(0, 1fr) !important; } .news > *, .ex-page { min-width: 0; max-width: 100%; } body { overflow-x: clip; }
+.app { display: block; } .app > * { min-width: 0; max-width: 100%; }
+.cv__zoom { bottom: calc(var(--safe-b) + 112px + var(--cmp-reserve, 0px)); } .cv__zoom .cv-btn--s { width: 32px; height: 32px; font-size: 16px; }
+.cv__top .symbol__btn, .cv__top .symbol__btn > * { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .cv__top .symbol__btn { max-width: 100%; font-size: 14px; }
